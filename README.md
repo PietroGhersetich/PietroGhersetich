@@ -12,6 +12,8 @@ Double M.Sc. student in **Computer Science & Engineering** and **Data Science** 
 
 - **ML & Data Quality**: Data Quality ML Pipeline — End-to-end data quality assessment, cleaning, and exploratory analysis with downstream ML experiments [repo](https://github.com/PietroGhersetich/data-quality-ml-pipeline)
 
+- **Knowledge Graphs**: Los Angeles 311 Knowledge Graph — End-to-end Linked Open Data pipeline (OWL, RML, SHACL, GraphDB) linked to Wikidata with a live TypeScript/Leaflet SPARQL explorer [repo](https://github.com/PietroGhersetich/la311-knowledge-graph)
+
 **Software Engineering & Systems**
 
 - **Full-Stack Web**: Working Groups Web App — Collaborative working group management in Java (Servlets, Thymeleaf, MySQL) across Pure HTML and RIA architectures [repo](https://github.com/PietroGhersetich/working-groups-web-app)
